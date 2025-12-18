@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+html,
+body {
+  @apply dark:bg-black dark:text-[#eee];
+}
+
+button {
+  @apply p-2 rounded text-black;
+}
